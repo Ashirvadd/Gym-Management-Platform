@@ -1,0 +1,5 @@
+webalizer/
+xampp/
+*.log
+.DS_Store
+Thumbs.db
